@@ -43,7 +43,7 @@ export const education = [
       "Peer-mentored 18 undergraduate students across quantitative psychology & cognitive neuroscience, with emphasis on statistical modelling & experimental design",
       "Departmental Research Assistant contributing to collaborative projects in digital behaviour, affective neuroscience, cognitive neuroscience, & educational policy",
       "Trained in neuroimaging workflows & clinical research integration under Dr. Harsha S, Head of Neurology",
-      "Acquired hands-on training in neuroanatomy, neurophysiology, & radiological interpretation through structured clinical exposure"
+      "Acquired hands-on training in neuroanatomy, neurophysiology, & radiological interpretation through structured clinical exposure at a medical college as part of the curriculum"
     ]
   },
   {
@@ -67,7 +67,7 @@ export const dissertation = {
   highlights: [
     "Designed & implemented a browser-based, within-subject human–AI interaction experiment, developing a controlled paradigm to measure participants' expectations, responses, decision-making, & affect across three AI communication conditions",
     "Demonstrated that AI social-signal structure significantly influenced behavioural reliance, with acceptance increasing from <28% under minimal social signalling to <66% under positive-only signalling (F(2, 228) = 573.79, η²G = .65)",
-    "Demonstrated a prediction-error pathway to disengagement: cumulative negative prediction error correlated with both behavioural disengagement (r = .446, p = .001) and quit-related feelings (r = .390, p = .001); mediation analyses indicated ~48–58% of the social-signal effect on disengagement operated through negative prediction error"
+    "Demonstrated a prediction-error pathway to disengagement: cumulative negative prediction error correlated with both behavioural disengagement (r = .446, p = .001) and quit-related feelings (r = .390, p = .001), explaining <20% and <15% of variance respectively; mediation analyses indicated ~48–58% of the social-signal effect on disengagement operated through negative prediction error"
   ]
 }
 
@@ -77,7 +77,7 @@ export const publications = {
       authors: "Neriah Samraksha, Dr. Sangeetha S.R., Dr. Patteswari D.",
       title: "Narrative Review on Neural Synchrony & Shared Consciousness in Romantic Intimacy",
       journal: "Journal of Psychosexual Health (Sage Publications)",
-      ranking: "Q4 Scopus",
+      ranking: "Q3 Scopus",
       doi: "https://doi.org/10.1177/26318318261421672",
       year: "2025"
     },
@@ -93,11 +93,11 @@ export const publications = {
       authors: "Dr. Sangeetha S.R., Dr. Patteswari D., Neriah Samraksha",
       title: "Disconnection & Data Persistence in Next-Generation Digital Public Health Systems Integrating Blockchain & IoT",
       journal: "Springer Nature",
-      status: "Accepted",
-      year: "2025"
+      status: "Forthcoming",
+      year: "2026"
     },
     {
-      authors: "Dr. Sangeetha S.R., Neriah Samraksha, Dr. Patteswari D., Dr. Neha Farheen Mushtaq, M Kavya",
+      authors: "Dr. Sangeetha S.R., Dr. Patteswari D., Neriah Samraksha, Dr. Neha Farheen Mushtaq, M Kavya",
       title: "Pornography Use Motivations as Predictors of Sexual Compulsivity and Kink Orientation Among Adult Men",
       journal: "Journal of Psychosexual Health",
       ranking: "Q3 Scopus",
@@ -108,21 +108,7 @@ export const publications = {
       title: "The Impact of Cultural Beliefs & Stigma on Dementia Care & Diagnosis: A Scoping Review",
       journal: "Health & Social Care in the Community (Wiley)",
       ranking: "Q1 Scopus",
-      status: "Accepted",
-      year: "2025"
-    },
-    {
-      authors: "Dr. Sangeetha S.R., Dr. Patteswari D., Neriah Samraksha",
-      title: "A Comparison Study of Indian National Educational Policy 2020 With Global Educational Systems",
-      journal: "Springer-Palgrave Macmillan",
-      status: "Accepted",
-      year: "2025"
-    },
-    {
-      authors: "Dr. Patteswari D., Dr. Sangeetha S.R., Neriah Samraksha",
-      title: "Structural Reforms for Inclusive & Equitable Education Under NEP 2020",
-      journal: "Springer-Palgrave Macmillan",
-      status: "Accepted",
+      status: "Accepted for publication; publication deferred pending funding",
       year: "2025"
     },
     {
@@ -185,7 +171,7 @@ export const conferences = [
     venue: "Indian Institute of Technology, Roorkee",
     date: "December 2025",
     paper: "Health Behaviours & Quality of Life Among the Ageing Population in Rural & Urban India: A Cross-Sectional Study",
-    description: "Conducted independent & Bayesian t-tests, multiple regression, & Hayes PROCESS (Model 4) mediation analysis to identify environmental health & physical activity as key predictors of QoL."
+    description: "Conducted independent & Bayesian t-tests, multiple regression, & Hayes PROCESS (Model 4) mediation analysis to identify environmental health & physical activity as key predictors of QoL, with ecological & behavioural factors fully mediating urban–rural differences."
   },
   {
     name: "CogniSense+ International Conference",
@@ -236,7 +222,7 @@ export const workshops = [
     title: "Expert Facilitator – Quantitative Research Methods (SPSS & R)",
     venue: "Alliance School of Liberal Arts & Humanities, Alliance University",
     date: "August 2025",
-    description: "Invited to independently design & lead a 2-day intensive workshop for ~80 undergraduate & postgraduate psychology students. Delivered hands-on training in statistical analysis using SPSS & R, covering data handling, hypothesis testing, & model-based inference."
+    description: "Invited to independently design & lead a 2-day intensive workshop for ~80 undergraduate & postgraduate psychology students. Delivered hands-on training in statistical analysis using SPSS & R, covering data handling, hypothesis testing, & model-based inference, with structured applied learning modules bridging theoretical concepts with real dataset implementation."
   }
 ]
 
@@ -249,7 +235,7 @@ export const experience = [
     highlights: [
       "Own the behavioural architecture for a commercial synthetic-persona platform, developing a 12-archetype, 16-dimension behavioural model & 10-layer persona framework integrating Big Five, Schwartz values, appraisal theory, & possible selves across 380+ production personas",
       "Develop an appraisal-based computational affect system modelling 28 emotions in a three-dimensional affect space, incorporating appraisal weights, precision-gated affect carry-over, goal-conflict-driven ambivalence, & confidence-gated abstention",
-      "Lead measurement & research-integrity for the platform, designing subject-level holdouts, unseen-dataset transfer tests, preregistered experiments, & an evidence-to-claim framework"
+      "Lead measurement & research-integrity for the platform, designing subject-level holdouts, unseen-dataset transfer tests, preregistered experiments, & an evidence-to-claim framework to ensure external product claims are supported by rigorous validation"
     ]
   },
   {
@@ -258,10 +244,9 @@ export const experience = [
     period: "July 2023 – March 2026",
     location: "Mysuru, Karnataka, India",
     highlights: [
-      "Delivered freelance research consultation & data analysis solutions to 150+ clients across social sciences, literature, & scientific domains",
-      "Contributed to comprehensive reports for 132 research projects, ensuring <4% plagiarism compliance",
-      "Analyzed 479 datasets using SPSS, R, & Excel for quantitative projects",
-      "Synthesized literature reviews for 198 projects & provided actionable recommendations"
+      "Provided research methodology, statistical analysis, & academic consulting to 150+ clients across the social sciences, humanities, & health sciences, supporting study design, data interpretation, & research quality",
+      "Supported 132 research projects through methodological guidance, statistical reporting, & technical documentation while ensuring adherence to institutional & academic integrity standards",
+      "Analyzed & interpreted 479 quantitative datasets using SPSS, R, & Excel, advising researchers on appropriate statistical methods, assumptions, & interpretation of results"
     ]
   },
   {
@@ -270,8 +255,8 @@ export const experience = [
     period: "July 2022 – June 2024",
     location: "Mysuru, Karnataka, India",
     highlights: [
-      "Designed qualitative instruments & conducted thematic analysis (NVivo), integrating SPSS/R for data triangulation across 48 multi-domain research projects",
-      "Led 120+ stakeholder interviews & translated qualitative data into structured reports"
+      "Designed qualitative instruments & conducted thematic analysis (NVivo), integrating SPSS/R for data triangulation across 48 multi-domain research projects under Dr. Lancy D'Souza, Head of Psychology",
+      "Led 120+ stakeholder interviews & translated qualitative data into structured reports, ensuring ethical compliance, data integrity, & efficient project delivery"
     ]
   },
   {
@@ -280,19 +265,9 @@ export const experience = [
     period: "November 2021 – June 2022",
     location: "Mysuru, Karnataka, India",
     highlights: [
-      "Conducted statistical analyses on large datasets using SPSS & R",
+      "Conducted statistical analyses on large datasets using SPSS & R & reported findings in structured formats",
       "Diagnosed & corrected data integrity issues to enhance analysis reliability",
-      "Managed research documentation & archives for ongoing & future reference"
-    ]
-  },
-  {
-    title: "UX Researcher",
-    company: "Kollback Global",
-    period: "July 2022 – June 2023",
-    location: "Bengaluru, Karnataka, India",
-    highlights: [
-      "Conducted analysis on UX principles & underlying psychology",
-      "Examined application in product design & delivered structured reports to stakeholders"
+      "Managed research documentation & archives for ongoing & future reference under Dr. Lancy D'Souza, Head of Psychology"
     ]
   }
 ]
@@ -305,7 +280,17 @@ export const internships = [
     location: "Mysuru, Karnataka, India",
     highlights: [
       "Received hands-on training in acquisition & interpretation of electrophysiological data (EEG, EMG) with 150+ patients under Dr. Harsha S",
-      "Developed foundational proficiency in analyzing neuroimaging data (MRI, CT) through exposure to 30+ patient cases in the Department of Radiology"
+      "Developed foundational proficiency in analyzing neuroimaging data (MRI, CT) through exposure to 30+ patient cases in the Department of Radiology under Dr. Vanitha"
+    ]
+  },
+  {
+    title: "UX Researcher",
+    company: "Kollback Global",
+    period: "July 2022 – June 2023",
+    location: "Bengaluru, Karnataka, India",
+    highlights: [
+      "Conducted analysis on UX principles & underlying psychology, examining their application in product design",
+      "Delivered a structured report summarizing findings & recommendations to the organization & its founder"
     ]
   },
   {
@@ -314,12 +299,39 @@ export const internships = [
     period: "Sept 2021 – Oct 2021",
     location: "Shivamogga, Karnataka, India",
     highlights: [
-      "Received intensive multidisciplinary training in clinical psychology, psychiatry, & psychiatric rehabilitation",
+      "Received intensive multidisciplinary training in clinical psychology, psychiatry, & psychiatric rehabilitation under psychologists, psychiatrists, psychometricians, & psychiatric social workers",
       "Worked with children with special needs & neuropsychiatric cases across developmental, behavioural, & psychosocial concerns",
-      "Developed applied familiarity with DSM & ICD diagnostic frameworks & clinical documentation practices"
+      "Participated in psychiatric rehabilitation programs involving chronic psychotic disorders & personality disorders, developing applied familiarity with DSM & ICD diagnostic frameworks & clinical documentation practices"
     ]
   }
 ]
+
+export const skills = {
+  technical: [
+    {
+      category: "Research Methods",
+      items: "Experimental design, research synthesis, model-based inference, psychometrics, mixed-methods analysis, meta-analysis"
+    },
+    {
+      category: "Quantitative & Computational Methods",
+      items: "Statistical modelling, computational modelling, multivariate inference, regression, mediation, Bayesian approaches"
+    },
+    {
+      category: "Programming & Analysis",
+      items: "Python, R, SPSS, NVivo"
+    },
+    {
+      category: "Experimentation & Data Collection",
+      items: "PsychoPy, Qualtrics, SurveyMonkey, behavioural experiment design, survey methodology"
+    },
+    {
+      category: "Research Software & Infrastructure",
+      items: "FastAPI, SQLAlchemy/SQLModel, PostgreSQL, Alembic, pytest, Docker, Git, GitHub Actions"
+    }
+  ],
+  scientificPractice: "Academic writing, knowledge translation, editorial research, stakeholder communication, project execution, mentorship, collaboration, ethics & data integrity",
+  languages: "English (Fluent), French (Conversational)"
+}
 
 export const navigation = [
   { name: "About", href: "#about" },
