@@ -1,13 +1,10 @@
-// Portfolio Configuration
-// Easy to modify all content from this central config file
-
 export const siteConfig = {
   name: "Neriah Samraksha",
   title: "Cognitive Neuroscience Researcher",
   description: "Academic portfolio of Neriah Samraksha - M.Sc. Cognitive Neuroscience researcher specializing in computational modeling, human-AI interaction, and affective neuroscience.",
   email: "samrakshaneriah@gmail.com",
   phone: "+91-8073399370",
-  location: "Mysuru, Karnataka, India",
+  location: "Bengaluru, Karnataka, India",
   resumeUrl: "/resume.pdf",
   links: {
     googleScholar: "https://scholar.google.com/citations?user=uaH6nZUAAAAJ&hl=en",
@@ -22,9 +19,11 @@ export const education = [
     degree: "M.Sc. Cognitive Neuroscience",
     period: "September 2024 – June 2026",
     location: "Mysuru, Karnataka, India",
-    cgpa: "9.62 (Distinction)",
+    cgpa: "9.55 (Distinction)",
     achievements: [
-      "AIR 656, GATE 2026 (XH-C5 Psychology), Indian Institute of Technology Guwahati"
+      "Ranked First in Cohort of Batch 2024–2026",
+      "AIR 656, GATE 2026 (XH-C5 Psychology), Indian Institute of Technology Guwahati",
+      "UGC-NET Qualified (Assistant Professor in Psychology), University Grants Commission, NTA (2026)"
     ],
     coursework: [
       "Principles of Neuroscience",
@@ -41,10 +40,10 @@ export const education = [
       "Psychometrics"
     ],
     activities: [
-      "Peer-mentored 18 undergraduate students across quantitative psychology & cognitive neuroscience",
+      "Peer-mentored 18 undergraduate students across quantitative psychology & cognitive neuroscience, with emphasis on statistical modelling & experimental design",
       "Departmental Research Assistant contributing to collaborative projects in digital behaviour, affective neuroscience, cognitive neuroscience, & educational policy",
       "Trained in neuroimaging workflows & clinical research integration under Dr. Harsha S, Head of Neurology",
-      "Acquired hands-on training in neuroanatomy, neurophysiology, & radiological interpretation"
+      "Acquired hands-on training in neuroanatomy, neurophysiology, & radiological interpretation through structured clinical exposure"
     ]
   },
   {
@@ -66,8 +65,9 @@ export const dissertation = {
   title: "Social Signal Structure in Human-AI Collaboration with Prediction-Error Driven Affect Updates, Scrounging, & Disengagement: A Computational-Behavioral Study",
   supervisor: "Dr. Sangeetha S. R.",
   highlights: [
-    "Developed a computational-behavioural modelling framework leveraging prediction-error modelling, experimental design, & statistical inference to quantify affective updating in human–AI interaction",
-    "Designed & implemented an experimental paradigm integrating behavioural data with model-based inference to examine opportunistic reliance (scrounging) & adaptive decision-making in AI-assisted task environments"
+    "Designed & implemented a browser-based, within-subject human–AI interaction experiment, developing a controlled paradigm to measure participants' expectations, responses, decision-making, & affect across three AI communication conditions",
+    "Demonstrated that AI social-signal structure significantly influenced behavioural reliance, with acceptance increasing from <28% under minimal social signalling to <66% under positive-only signalling (F(2, 228) = 573.79, η²G = .65)",
+    "Demonstrated a prediction-error pathway to disengagement: cumulative negative prediction error correlated with both behavioural disengagement (r = .446, p = .001) and quit-related feelings (r = .390, p = .001); mediation analyses indicated ~48–58% of the social-signal effect on disengagement operated through negative prediction error"
   ]
 }
 
@@ -97,10 +97,18 @@ export const publications = {
       year: "2025"
     },
     {
+      authors: "Dr. Sangeetha S.R., Neriah Samraksha, Dr. Patteswari D., Dr. Neha Farheen Mushtaq, M Kavya",
+      title: "Pornography Use Motivations as Predictors of Sexual Compulsivity and Kink Orientation Among Adult Men",
+      journal: "Journal of Psychosexual Health",
+      ranking: "Q3 Scopus",
+      year: "2026"
+    },
+    {
       authors: "Dr. Jeevitha Gowda R, Neriah Samraksha",
       title: "The Impact of Cultural Beliefs & Stigma on Dementia Care & Diagnosis: A Scoping Review",
       journal: "Health & Social Care in the Community (Wiley)",
       ranking: "Q1 Scopus",
+      status: "Accepted",
       year: "2025"
     },
     {
@@ -132,7 +140,7 @@ export const publications = {
       year: "2025"
     },
     {
-      authors: "Dr. Sangeetha S.R., Neriah Samraksha, Shreya Karakatti, Dr. Patteswari D.",
+      authors: "Dr. Sangeetha S.R., Neriah Samraksha, Dr. Patteswari D.",
       title: "Neuroethics & AI Bias: Towards a Cognitive Framework for Evaluating Algorithmic Integrity in Academic Research",
       journal: "Jenny Stanford Publishing",
       status: "Accepted",
@@ -151,17 +159,27 @@ export const publications = {
       title: "Social Media Engagement & Psychosocial Body-Related Outcomes among Adults: Study from Three Southern Indian States",
       journal: "Sage's Psychological Reports",
       ranking: "Q2 Scopus"
-    },
-    {
-      authors: "Dr. Shashthara P., Dr. Patteswari D., Dr. Sangeetha S.R., Neriah Samraksha",
-      title: "Atypical Presentation of Cerebral Venous Sinus Thrombosis With Unilateral Lower Motor Neuron Facial Palsy in a Young Adult",
-      journal: "Neurocirugia",
-      ranking: "Q3 Scopus"
     }
   ]
 }
 
+export const researchProjects = [
+  {
+    title: "The Violation-Restructuring Hypothesis: How Perceptual, Statistical, and Causal Violations Restructure Mental Representations in Human Cognition",
+    authors: "Neriah Samraksha, Pavana P Karanth, Siddhant Dutta",
+    description: "Prediction error theories distinguish between within-model parameter updates and wholesale model revision, yet no formal account specifies which error types — perceptual, statistical, or causal — cross that threshold. Using Bayesian computational models and controlled behavioural experiments across visual and causal reasoning tasks, this project derives and tests a typology of violation that predicts the depth of representational restructuring in human cognition."
+  }
+]
+
 export const conferences = [
+  {
+    name: "International Conference on Life Education and Well-Being",
+    venue: "The Education University of Hong Kong, Ting Kok, Hong Kong",
+    date: "December 2025",
+    paper: "\u201CWe're Not the Same Anymore\u201D: Emerging Adults in a Post-Pandemic World Navigating Social Anxiety, Support, Motivation and Quality of Life",
+    description: "Conducted correlation & multiple regression analyses among 904 emerging adults, identifying social support as the strongest predictor of QoL and intrinsic motivation as a key correlate of life satisfaction.",
+    type: "accepted"
+  },
   {
     name: "AHEAD International Conference",
     venue: "Indian Institute of Technology, Roorkee",
@@ -213,7 +231,27 @@ export const conferences = [
   }
 ]
 
+export const workshops = [
+  {
+    title: "Expert Facilitator – Quantitative Research Methods (SPSS & R)",
+    venue: "Alliance School of Liberal Arts & Humanities, Alliance University",
+    date: "August 2025",
+    description: "Invited to independently design & lead a 2-day intensive workshop for ~80 undergraduate & postgraduate psychology students. Delivered hands-on training in statistical analysis using SPSS & R, covering data handling, hypothesis testing, & model-based inference."
+  }
+]
+
 export const experience = [
+  {
+    title: "Lead Computational Neuroscientist",
+    company: "Synthetic People AI",
+    period: "July 2026 – Present",
+    location: "Bengaluru, Karnataka, India",
+    highlights: [
+      "Own the behavioural architecture for a commercial synthetic-persona platform, developing a 12-archetype, 16-dimension behavioural model & 10-layer persona framework integrating Big Five, Schwartz values, appraisal theory, & possible selves across 380+ production personas",
+      "Develop an appraisal-based computational affect system modelling 28 emotions in a three-dimensional affect space, incorporating appraisal weights, precision-gated affect carry-over, goal-conflict-driven ambivalence, & confidence-gated abstention",
+      "Lead measurement & research-integrity for the platform, designing subject-level holdouts, unseen-dataset transfer tests, preregistered experiments, & an evidence-to-claim framework"
+    ]
+  },
   {
     title: "Research Development Consultant",
     company: "Freelance / Independent",
@@ -255,6 +293,30 @@ export const experience = [
     highlights: [
       "Conducted analysis on UX principles & underlying psychology",
       "Examined application in product design & delivered structured reports to stakeholders"
+    ]
+  }
+]
+
+export const internships = [
+  {
+    title: "Neuroimaging Trainee",
+    company: "Department of Neurology, JSS Hospital",
+    period: "Feb 2024 – April 2024",
+    location: "Mysuru, Karnataka, India",
+    highlights: [
+      "Received hands-on training in acquisition & interpretation of electrophysiological data (EEG, EMG) with 150+ patients under Dr. Harsha S",
+      "Developed foundational proficiency in analyzing neuroimaging data (MRI, CT) through exposure to 30+ patient cases in the Department of Radiology"
+    ]
+  },
+  {
+    title: "Student Intern",
+    company: "Manasa Nursing Home Private Ltd",
+    period: "Sept 2021 – Oct 2021",
+    location: "Shivamogga, Karnataka, India",
+    highlights: [
+      "Received intensive multidisciplinary training in clinical psychology, psychiatry, & psychiatric rehabilitation",
+      "Worked with children with special needs & neuropsychiatric cases across developmental, behavioural, & psychosocial concerns",
+      "Developed applied familiarity with DSM & ICD diagnostic frameworks & clinical documentation practices"
     ]
   }
 ]
