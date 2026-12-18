@@ -71,13 +71,13 @@ export function HeroSection() {
                 <span className="font-medium text-primary">Samraksha</span>
               </motion.h1>
 
-              {/* Updated Intro */}
+              {/* Intro */}
               <motion.p 
                 custom={2}
                 variants={fadeInUp}
                 className="exhibition-text max-w-lg"
               >
-                Hello, I'm Neriah Samraksha. I am a Cognitive Neuroscience researcher and research consultant driven by a deep curiosity about the nature of consciousness, human intimacy, and the architecture of thought. My interdisciplinary approach bridges neuroscience, psychology, and computational modeling to explore how subjective experience arises from neural processes, and how we can scientifically approach concepts once thought ineffable.
+                Hello, I'm Neriah Samraksha. I am a Cognitive Neuroscience researcher and Lead Computational Neuroscientist driven by a deep curiosity about the nature of consciousness, human intimacy, and the architecture of thought. My interdisciplinary approach bridges neuroscience, psychology, and computational modeling to explore how subjective experience arises from neural processes, and how we can scientifically approach concepts once thought ineffable.
               </motion.p>
 
               {/* CTAs */}
