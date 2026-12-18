@@ -86,12 +86,19 @@ function PublicationCard({ pub, index }: { pub: typeof publications.published[0]
 }
 
 function ConferenceCard({ conf }: { conf: typeof conferences[0] }) {
+  const typeLabel =
+    conf.type === "poster"
+      ? "Poster"
+      : conf.type === "co-presentation"
+      ? "Co-Presentation"
+      : "Paper"
+
   return (
     <Card className="h-full border-border/50 bg-card/50 backdrop-blur-sm hover:shadow-lg transition-all duration-300 group">
       <CardContent className="p-6 space-y-4">
         <div className="flex items-start justify-between gap-2">
           <Badge variant={conf.type === "poster" ? "secondary" : "default"} className="text-xs">
-            {conf.type === "poster" ? "Poster" : "Paper"}
+            {typeLabel}
           </Badge>
           <span className="text-xs text-muted-foreground">{conf.date}</span>
         </div>
@@ -111,6 +118,12 @@ function ConferenceCard({ conf }: { conf: typeof conferences[0] }) {
         <p className="text-sm text-muted-foreground/80 line-clamp-3">
           {conf.description}
         </p>
+
+        {conf.note && (
+          <p className="text-xs italic text-muted-foreground">
+            {conf.note}
+          </p>
+        )}
 
         {conf.link && (
           <Button
@@ -135,6 +148,8 @@ export function PublicationsSection() {
   const autoplayPlugin = React.useRef(
     Autoplay({ delay: 4000, stopOnInteraction: true, stopOnMouseEnter: true })
   )
+
+  const presentedCount = conferences.filter((c) => c.type !== "accepted").length
 
   return (
     <section id="publications" className="py-24 lg:py-32">
@@ -179,11 +194,20 @@ export function PublicationsSection() {
               </div>
             </div>
             <div className="flex items-center gap-3">
+              <div className="p-2 rounded-lg bg-secondary">
+                <FileText className="size-5 text-muted-foreground" />
+              </div>
+              <div>
+                <p className="font-serif text-2xl font-light">{publications.inPreparation.length}</p>
+                <p className="museum-label">In Preparation</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-3">
               <div className="p-2 rounded-lg bg-muted">
                 <FileText className="size-5 text-muted-foreground" />
               </div>
               <div>
-                <p className="font-serif text-2xl font-light">{conferences.length}</p>
+                <p className="font-serif text-2xl font-light">{presentedCount}</p>
                 <p className="museum-label">Conference Presentations</p>
               </div>
             </div>
@@ -192,9 +216,10 @@ export function PublicationsSection() {
           {/* Tabs */}
           <motion.div variants={fadeInUp}>
             <Tabs defaultValue="published" className="space-y-8">
-              <TabsList className="bg-secondary/50">
+              <TabsList className="bg-secondary/50 flex-wrap h-auto">
                 <TabsTrigger value="published">Published & Accepted</TabsTrigger>
                 <TabsTrigger value="review">Under Review</TabsTrigger>
+                <TabsTrigger value="preparation">In Preparation</TabsTrigger>
                 <TabsTrigger value="conferences">Conferences</TabsTrigger>
               </TabsList>
 
@@ -244,6 +269,28 @@ export function PublicationsSection() {
                         </p>
                         <p className="text-sm text-muted-foreground/80 italic">
                           {pub.journal}
+                        </p>
+                      </CardContent>
+                    </Card>
+                  ))}
+                </div>
+              </TabsContent>
+
+              <TabsContent value="preparation" className="space-y-6">
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {publications.inPreparation.map((pub, index) => (
+                    <Card key={index} className="border-border/50 bg-card/50 backdrop-blur-sm">
+                      <CardContent className="p-6 space-y-4">
+                        <div className="flex items-center gap-2">
+                          <Badge variant="outline" className="text-xs">
+                            In Preparation
+                          </Badge>
+                        </div>
+                        <h4 className="font-serif text-lg font-medium text-foreground leading-tight">
+                          {pub.title}
+                        </h4>
+                        <p className="text-sm text-muted-foreground">
+                          {pub.authors}
                         </p>
                       </CardContent>
                     </Card>
