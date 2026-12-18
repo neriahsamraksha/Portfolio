@@ -143,6 +143,47 @@ export function AboutSection() {
                       </div>
                     )}
 
+                    {/* Electives */}
+                    {edu.electives && (
+                      <div className="space-y-2">
+                        <span className="text-sm font-medium text-foreground">
+                          Electives
+                        </span>
+
+                        <div className="flex flex-wrap gap-1.5">
+                          {edu.electives.map((elective, i) => (
+                            <Badge
+                              key={i}
+                              variant="outline"
+                              className="text-xs font-normal"
+                            >
+                              {elective}
+                            </Badge>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {/* Activities */}
+                    {edu.activities && (
+                      <div className="space-y-2">
+                        <span className="text-sm font-medium text-foreground">
+                          Activities
+                        </span>
+
+                        <ul className="space-y-1">
+                          {edu.activities.map((activity, i) => (
+                            <li
+                              key={i}
+                              className="text-sm text-muted-foreground pl-6 relative before:content-[''] before:absolute before:left-2 before:top-2 before:size-1.5 before:rounded-full before:bg-primary/50"
+                            >
+                              {activity}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
+
                   </CardContent>
                 </Card>
               </motion.div>
@@ -151,7 +192,7 @@ export function AboutSection() {
 
           {/* Dissertation */}
           <motion.div variants={fadeInUp}>
-            <Card className="border-primary/20 bg-card/80 backdrop-blur-sm overflow-hidden">
+            <Card className="relative border-primary/20 bg-card/80 backdrop-blur-sm overflow-hidden">
               <div className="absolute top-0 left-0 w-1 h-full bg-primary" />
 
               <CardContent className="p-8 lg:p-10 space-y-6">
@@ -172,7 +213,7 @@ export function AboutSection() {
                     </h3>
 
                     <p className="text-sm text-muted-foreground">
-                      Supervisor: {dissertation.supervisor}
+                      Supervisor: {dissertation.supervisor} · {dissertation.period}
                     </p>
                   </div>
                 </div>
