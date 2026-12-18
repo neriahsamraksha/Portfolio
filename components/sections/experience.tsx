@@ -2,7 +2,7 @@
 
 import * as React from "react"
 import { motion, useInView } from "framer-motion"
-import { Briefcase, MapPin, Calendar, Users } from "lucide-react"
+import { Briefcase, MapPin, Calendar } from "lucide-react"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import { experience } from "@/config/portfolio"
@@ -41,7 +41,7 @@ export function ExperienceSection() {
               Experience & Teaching
             </h2>
             <p className="exhibition-text max-w-2xl">
-              A trajectory of research consultation, data analysis, and academic mentorship 
+              A trajectory of computational modeling, research analysis, and academic mentorship 
               across diverse domains and institutions.
             </p>
           </motion.div>
