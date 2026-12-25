@@ -58,7 +58,7 @@ export function Navigation() {
             </motion.a>
 
             {/* Desktop Navigation */}
-            <div className="hidden md:flex md:items-center md:gap-1">
+            <div className="hidden lg:flex lg:items-center lg:gap-1">
               {navigation.map((item) => (
                 <motion.button
                   key={item.name}
@@ -105,7 +105,7 @@ export function Navigation() {
             </div>
 
             {/* Mobile Menu Button */}
-            <div className="flex items-center gap-2 md:hidden">
+            <div className="flex items-center gap-2 lg:hidden">
               {mounted && (
                 <motion.button
                   onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
@@ -141,7 +141,7 @@ export function Navigation() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-40 md:hidden"
+            className="fixed inset-0 z-40 lg:hidden"
           >
             <div 
               className="absolute inset-0 bg-background/95 backdrop-blur-md"
