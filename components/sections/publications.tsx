@@ -67,6 +67,11 @@ function PublicationCard({ pub, index }: { pub: typeof publications.published[0]
           <p className="text-sm text-muted-foreground/80 italic">
             {pub.journal}
           </p>
+          {pub.status && pub.status !== "Accepted" && (
+            <p className="text-xs italic text-muted-foreground">
+              {pub.status}
+            </p>
+          )}
         </div>
 
         {pub.doi && (
