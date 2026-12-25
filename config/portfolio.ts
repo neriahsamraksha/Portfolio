@@ -23,7 +23,7 @@ export const education = [
     achievements: [
       "Ranked First in Cohort of Batch 2024–2026",
       "AIR 656, GATE 2026 (XH-C5 Psychology), Indian Institute of Technology Guwahati",
-      "UGC-NET Qualified (Assistant Professor in Psychology), University Grants Commission, NTA (2026)"
+      "UGC-NET Qualified (Assistant Professor in Psychology) by University Grants Commission, NTA (2026)"
     ],
     coursework: [
       "Principles of Neuroscience",
@@ -81,22 +81,21 @@ export const publications = {
       title: "A Narrative Review of Neural Synchrony and Oscillations in Shared Consciousness of Self and Other in Romantic Intimacy",
       journal: "Journal of Psychosexual Health (Sage Publications)",
       ranking: "Q3 Scopus",
-      doi: "https://doi.org/10.1177/26318318261421672",
-      year: "2025"
+      doi: "https://doi.org/10.1177/26318318261421672"
     },
     {
       authors: "Dr. Sangeetha S.R., Neriah Samraksha, Shreya Karakatti, Dr. Patteswari D.",
       title: "Perceptual Distortions of Social Support in Multi-Age Cohort as a Function of Internet Addiction & Attention Control",
       journal: "Addictive Behaviors (Elsevier)",
       ranking: "Q1 Scopus",
-      doi: "https://doi.org/10.1016/j.addbeh.2025.108566",
-      year: "2025"
+      doi: "https://doi.org/10.1016/j.addbeh.2025.108566"
     },
     {
       authors: "Dr. Sangeetha S.R., Dr. Patteswari D., Neriah Samraksha",
       title: "Disconnection & Data Persistence in Next-Generation Digital Public Health Systems Integrating Blockchain & IoT",
       journal: "Springer Nature",
       status: "Forthcoming",
+      doi: "https://link.springer.com/book/9783032362742",
       year: "2027"
     },
     {
@@ -104,22 +103,20 @@ export const publications = {
       title: "Pornography Use Motivations as Predictors of Sexual Compulsivity and Kink Orientation in a Cohort of Young Adult Men",
       journal: "Journal of Psychosexual Health (Sage Publications)",
       ranking: "Q3 Scopus",
-      year: "2026"
+      doi: "https://doi.org/10.1177/26318318261508591"
     },
     {
       authors: "Dr. Jeevitha Gowda R, Neriah Samraksha",
       title: "The Impact of Cultural Beliefs & Stigma on Dementia Care & Diagnosis: A Scoping Review",
       journal: "Health & Social Care in the Community (Wiley)",
       ranking: "Q1 Scopus",
-      status: "Accepted for publication; publication deferred pending funding",
-      year: "2025"
+      status: "Accepted for publication and publication deferred pending funding"
     },
     {
       authors: "Neriah Samraksha, Dr. Sangeetha S.R., Dr. Patteswari D.",
       title: "Cognitive Vulnerabilities of Misrecognition & the Epistemology of Error in Scientific Fabrication Through AI",
       journal: "Jenny Stanford Publishing",
-      status: "Accepted",
-      year: "2025"
+      status: "Accepted"
     }
   ],
   underReview: [
@@ -160,10 +157,12 @@ export const researchProjects = [
     description: "Prediction error theories distinguish between within-model parameter updates and wholesale model revision, yet no formal account specifies which error types like perceptual, statistical, or causal cross that threshold. Using Bayesian computational models and controlled behavioral experiments across visual and causal reasoning tasks, this project derives and tests a typology of violation that predicts the depth of representational restructuring in human cognition."
   },
   {
-    title: "When to Learn Faster: Prediction-Error-Driven Associability, Loss-Averse Valuation, & the Change–Noise Dilemma in Adaptive Allocation Agents",
-    authors: "Neriah Samraksha",
+    title: "Losses Loom Faster: Loss Aversion as a Learning-Rate Signal in Reinforcement-Learning Allocation Agents",
+    formerTitle: "Formerly titled \u201CWhen to Learn Faster: Prediction-Error-Driven Associability, Loss-Averse Valuation, & the Change–Noise Dilemma in Adaptive Allocation Agents\u201D",
+    authors: "Neriah Samraksha, Aaryen Milan Mehta",
+    note: "Preregistered on OSF (under embargo)",
     status: "Ongoing",
-    description: "Adaptive agents must learn faster when the environment truly changes, but not when observations are merely noisy. This project derives a formal account of how loss-averse, reference-dependent valuation inflates prediction-error-driven associability (Pearce–Hall), and when that inflation helps or harms adaptation. Theory-derived learning modules (fixed-gain, Pearce–Hall, normative change-point, asymmetric & loss-averse) are embedded in a dual-stream Transformer–PPO allocation agent and tested against matched-capacity & meta-learned controls in synthetic environments with known ground truth, alongside compact cognitive models validated by parameter & model recovery. Trained agents transfer zero-shot to daily allocation across SPY & its 11 sector ETFs (2015–2025) and are evaluated on firm-level earnings-announcement & news data, under a locked, version-controlled analysis plan."
+    description: "Investigates the computational mechanisms through which prediction-error-driven associability and loss-averse, reference-dependent valuation interact to shape adaptive learning under environmental change and observation noise. Develops and empirically evaluates theory-informed learning mechanisms within meta-trained Transformer–PPO agents, examining how their interaction influences adaptation to genuine regime changes, sensitivity to noisy observations, and behavioral stability. Uses controlled synthetic environments with known ground truth, matched computational baselines, and systematic out-of-distribution evaluation, followed by zero-shot transfer to daily portfolio allocation across SPY, 11 US sector ETFs, and cash (2015–2025). The ongoing study integrates computational modeling, reinforcement learning, and behavioral theory within a reproducible, version-controlled experimental framework."
   },
   {
     title: "The Temporal Structure of Momentary Mood: Equation Discovery & a Test of Primacy",
@@ -277,9 +276,7 @@ export const experience = [
     period: "November 2021 – June 2022",
     location: "Mysuru, Karnataka, India",
     highlights: [
-      "Conducted statistical analyses on large datasets using SPSS & R & reported findings in structured formats",
-      "Diagnosed & corrected data integrity issues to enhance analysis reliability",
-      "Managed research documentation & archives for ongoing & future reference under Dr. Lancy D'Souza, Head of Psychology"
+      "Conducted statistical analyses on large datasets using SPSS & R & reported findings in structured formats; diagnosed & corrected data integrity issues to enhance analysis reliability; managed research documentation & archives for ongoing & future reference under Dr. Lancy D'Souza, Head of Psychology"
     ]
   }
 ]
