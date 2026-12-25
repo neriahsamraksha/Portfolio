@@ -85,11 +85,11 @@ export function ResearchSection() {
                       </div>
 
                       <div className="space-y-2 min-w-0 flex-1">
-                        <div className="flex flex-wrap items-start justify-between gap-x-4 gap-y-2">
-                          <h3 className="font-serif text-xl lg:text-2xl font-medium text-foreground leading-tight">
+                        <div className="flex items-start justify-between gap-4">
+                          <h3 className="flex-1 min-w-0 font-serif text-xl lg:text-2xl font-medium text-foreground leading-tight">
                             {project.title}
                           </h3>
-                          <Badge variant="outline" className="text-xs shrink-0">
+                          <Badge variant="outline" className="text-xs shrink-0 mt-1">
                             {project.status}
                           </Badge>
                         </div>
